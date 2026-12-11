@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="style5.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-hippo fa-xl fa-fade"></i>
+            </div>
+            <div class="navigation">
+                <a href="#">Главная</a>
+                <a href="#Portfolio">Портфолио</a>
+                <a href="#Contacts">Контакты</a>
+            </div>
+        </nav>
+        <div class="container">
+            <div class="header-row">
+                <img src="img/photo.jpg" alt="Андрей Мазуров" class="header-img wow animate__animated animate__fadeInLeft">
+                <div class="header-desc wow animate__animated animate__fadeInRight">
+                    <div class="header-timer">
+                        <p class="header-timer-text">До конца дня осталось</p>
+                        <samp class="header-timer-clock" id="countdown">00 : 00 : 00</samp>
+                    </div>
+                    <h1>Мазуров<br>АНДРЕЙ</h1>
+                    <p class="header-text">фрилансер, веб-разработчик,<br>создание сайтов</p>
+                    <div class="header-btns">
+                        <a href="#Portfolio" class="btn">Портфолио</a>
+                        <a href="#Contacts" class="btn-outline">Контакты</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section id="Portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title wow animate__animated animate__fadeInUp">Портфолио</h2>
+            <div class="portfolio-list">
+                <article class="portfolio-card wow animate__animated animate__fadeInRight">
+                    <img src="img/project1.jpg" alt="Магазин мебели" class="portfolio-img">
+                    <h3>Сайт магазина мебели</h3>
+                </article>
+                <article class="portfolio-card wow animate__animated animate__fadeInLeft">
+                    <img src="img/project2.jpg" alt="Туристическое агентство" class="portfolio-img">
+                    <h3>Сайт туристического агентства</h3>
+                </article>
+                <article class="portfolio-card wow animate__animated animate__fadeInRight" data-wow-delay="0.1s">
+                    <img src="img/project3.jpg" alt="Жилой комплекс" class="portfolio-img">
+                    <h3>Сайт жилого комплекса</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="Contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title wow animate__animated animate__fadeInUp">Контакты</h2>
+            <div class="contacts-list">
+                <a href="https://t.me/example" class="contacts-item wow animate__animated animate__fadeInUp"  data-wow-delay="0.2s" target="_blank" rel="noopener">
+                    <img src="img/telegram.png" alt="Telegram" class="contact-icon">
+                    <span>Написать в Telegram</span>
+                </a>
+                <a href="https://max.ru/example" class="contacts-item wow animate__animated animate__fadeInUp"  data-wow-delay="0.4s" target="_blank" rel="noopener">
+                    <img src="img/max.png" alt="Max" class="contact-icon">
+                    <span>Отправить в Max</span>
+                </a>
+                <a href="https://vk.ru/example" class="contacts-item wow animate__animated animate__fadeInUp"  data-wow-delay="0.6s" target="_blank" rel="noopener">
+                    <img src="img/vk.png" alt="VK" class="contact-icon">
+                    <span>Связаться Вконтакте</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p>© ВАШЕ ИМЯ<br>HTML-верстальщик, создание сайтов<br>ДОНЕЦК</p>
+            <p class="footer-note">💻Макет сверстан нативно</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script> new WOW().init(); </script>
+    <script src="timer.js"></script>
+</body>
+</html>
